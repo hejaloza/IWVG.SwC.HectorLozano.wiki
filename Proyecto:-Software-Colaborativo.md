@@ -40,7 +40,7 @@ Se debe implementar un método que realice lo siguiente en la clase Fraction:
 ## Mejora 4.2-Clase Fraction
 
 Se debe implementar un método que realice la siguiente operación en la Clase fracción:
-> El método consiste en igualar el numerador y el denominador de la fracción.
+> El método consiste en obtener el denominador de la fracción y sumarle 1 unidad.
 >Nota: Debe realizar los test correspondientes antes de subir los cambios.
 
 
